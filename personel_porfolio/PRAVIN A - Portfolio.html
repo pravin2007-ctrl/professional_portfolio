@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of PRAVIN A, an aspiring Semiconductor and VLSI Engineer focused on Verilog, digital IC design, FPGA prototyping, and EDA tools.">
+    <title>PRAVIN A | Semiconductor & VLSI Portfolio</title>
+    <link rel="stylesheet" href="./PRAVIN A - Portfolio_files/style.css">
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <div class="site-shell">
+        <!-- Profile sidebar: edit personal contact links here. -->
+        <aside class="profile-card">
+            <div class="profile-media">
+                <img src="./PRAVIN A - Portfolio_files/pravin_photo.jpeg" alt="PRAVIN A portrait">
+            </div>
+
+            <div class="profile-head">
+                <p class="eyebrow">Portfolio</p>
+                <h1>PRAVIN A</h1>
+                <p class="role">Aspiring Semiconductor & VLSI Engineer</p>
+            </div>
+
+            <a class="primary-link" href="#contact" data-target="contact">Get In Touch</a>
+            <a class="primary-link resume-download-link" href="./resume.html" target="_blank" rel="noreferrer">
+                Show Resume
+            </a>
+
+            <button class="contact-toggle" type="button" aria-expanded="false" aria-controls="quickContacts">
+                Show Contacts
+            </button>
+
+            <div class="quick-contacts" id="quickContacts">
+                <div class="contact-row">
+                    <span class="contact-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <path d="M4 6h16v12H4z"></path>
+                            <path d="m4 7 8 6 8-6"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <span>Email</span>
+                        <a href="mailto:pravin.a2024ece@sece.ac.in">pravin.a2024ece@sece.ac.in</a>
+                    </div>
+                </div>
+                <div class="contact-row">
+                    <span class="contact-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <span>Phone</span>
+                        <a href="tel:+919345802099">+91 93458 02099</a>
+                    </div>
+                </div>
+                <div class="contact-row">
+                    <span class="contact-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <path d="M10 6V5a2 2 0 0 1 2-2 2 2 0 0 1 2 2v1"></path>
+                            <path d="M4 7h16v12H4z"></path>
+                            <path d="M4 12h16"></path>
+                            <path d="M9 12v2h6v-2"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <span>Working</span>
+                        <p> Ex - FOSSEE Intern @ IITB</p>
+                    </div>
+                </div>
+                <div class="contact-row">
+                    <span class="contact-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false">
+                            <path d="M12 21s7-5.1 7-12a7 7 0 0 0-14 0c0 6.9 7 12 7 12z"></path>
+                            <path d="M12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <span>Location</span>
+                        <p>Namakkal, Tamil Nadu, India</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-links" aria-label="Social links">
+                <a href="https://www.linkedin.com/in/pravin0451p" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a href="https://github.com/pravin2007-ctrl" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="https://www.instagram.com/pravin0451p/" target="_blank" rel="noreferrer">Instagram</a>
+            </div>
+        </aside>
+
+        <main class="content-card">
+            <!-- Main navigation: each button opens the panel with the same data-target id. -->
+            <nav class="tab-nav" aria-label="Portfolio sections">
+                <button class="tab-link active" type="button" data-target="about">About</button>
+                <button class="tab-link" type="button" data-target="resume">Experience</button>
+                <button class="tab-link" type="button" data-target="projects">Projects</button>
+                <button class="tab-link" type="button" data-target="achievements">Achievements</button>
+                <button class="tab-link" type="button" data-target="certifications">Certifications</button>
+                <button class="tab-link" type="button" data-target="contact">Contact</button>
+            </nav>
+
+            <!-- About section -->
+            <section class="panel active" id="about">
+                <div class="panel-heading">
+                    <p class="eyebrow">About me</p>
+                    <h2>Designing digital systems</h2>
+                </div>
+
+                <div class="about-intro">
+                    <p>
+                        I am an Electronics and Communication Engineering student focused on VLSI design,
+                        digital IC development, semiconductor devices, Verilog HDL, FPGA prototyping, and
+                        circuit simulation. I enjoy connecting device-level thinking with practical digital
+                        systems that can be verified, simulated, and improved.
+                    </p>
+                    <p>
+                        My current learning path covers digital logic, SPICE implementation, charge pump
+                        simulations, EDA tools, and FPGA-based system design. I am building toward a career
+                        in digital IC design, embedded systems, and next-generation chip technologies.
+                    </p>
+                </div>
+
+                <h3 class="section-title">Why Hire Me?</h3>
+                <div class="strength-grid">
+                    <article class="info-card">
+                        <span class="card-mark">01</span>
+                        <h4>VLSI Fundamentals</h4>
+                        <p>Strong foundation in digital logic, circuit design, Verilog HDL, and semiconductor concepts.</p>
+                    </article>
+                    <article class="info-card">
+                        <span class="card-mark">02</span>
+                        <h4>EDA Tools</h4>
+                        <p>Experience with eSim, Xilinx Vivado, simulation workflows and FPGA prototyping.</p>
+                    </article>
+                    <article class="info-card">
+                        <span class="card-mark">03</span>
+                        <h4>Key Projects</h4>
+                        <p>Designed multi cycle 32 bit RISC V Processor with Co-Processor</p>
+                    </article>
+                    <article class="info-card">
+                        <span class="card-mark">04</span>
+                        <h4>Programming</h4>
+                        <p>Strong in C and basic in python (high level languages). Strong in verilog HDL languages </p>
+                    </article>
+                    <article class="info-card">
+                        <span class="card-mark">05</span>
+                        <h4>Consistent Learning</h4>
+                        <p>Exploring advanced topics in VLSI and digital design to stay updated with industry trends.</p>
+                    </article>
+                </div>
+
+                <h3 class="section-title">Featured Highlights</h3>
+                <div class="moving-carousel" aria-label="Featured highlights carousel">
+                    <div class="carousel-track">
+                        
+                        <a class="highlight-card" href="https://www.linkedin.com/posts/pravin0451p_srieshwar-eshwarites-iitbombay-activity-7384934068783644672-Jnn0?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFPxxOQBGjc6StbkZRP9z53mJT_UZylbTQ0/" target="_blank" rel="noreferrer">
+                            <img src="./PRAVIN A - Portfolio_files/eSim.jpeg" alt="FOSSEE internship highlight">
+                            <span>FOSSEE Internship</span>
+                        </a>
+                        <a class="highlight-card" href="https://www.linkedin.com/posts/pravin0451p_vlsi-semiconductor-chipdesign-activity-7415679575529160704-nbeq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFPxxOQBGjc6StbkZRP9z53mJT_UZylbTQ0" target="_blank" rel="noreferrer">
+                            <img src="./PRAVIN A - Portfolio_files/1_tops.jpg" alt="1-TOPS finalist highlight">
+                            <span>1-TOPS Finalist</span>
+                        </a>
+                        <a class="highlight-card" href="https://www.linkedin.com/posts/activity-7268647584850665472-v8uP?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFPxxOQBGjc6StbkZRP9z53mJT_UZylbTQ0" target="_blank" rel="noreferrer">
+                            <img src="./PRAVIN A - Portfolio_files/selfe_hack.jpg" alt="SelfE hackathon highlight">
+                            <span>SelfE Hackathon</span>
+                        </a>
+                        <a class="highlight-card" href="https://www.linkedin.com/posts/pravin0451p_nptel-vlsi-cmos-share-7456400049351053312-y8Zk?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFPxxOQBGjc6StbkZRP9z53mJT_UZylbTQ0" target="_blank" rel="noreferrer">
+                            <img src="./PRAVIN A - Portfolio_files/cmos_nptel.jpg" alt="NPTEL certification highlight">
+                            <span>NPTEL Top 1%</span>
+                        </a>
+                        <a class="highlight-card" href="https://www.linkedin.com/posts/activity-7326238438423224325-GkO8?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFPxxOQBGjc6StbkZRP9z53mJT_UZylbTQ0" target="_blank" rel="noreferrer">
+                            <img src="./PRAVIN A - Portfolio_files/skillrack.jpg" alt="Skillrack highlight">
+                            <span>Skillrack Performer</span>
+                        </a>
+                        <a class="highlight-card" href="https://www.linkedin.com/posts/pravin0451p_nptel-elitesilver-top2percent-activity-7396510093942632448-yv64?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFPxxOQBGjc6StbkZRP9z53mJT_UZylbTQ0" target="_blank" rel="noreferrer">
+                            <img src="./PRAVIN A - Portfolio_files/nptel.jpg" alt="NPTEL certification highlight">
+                            <span>NPTEL Top 2%</span>
+                        </a>
+                        <a class="highlight-card" href="https://www.linkedin.com/posts/pravin0451p_srieshwar-eshwarites-iitbombay-activity-7384934068783644672-Jnn0?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFPxxOQBGjc6StbkZRP9z53mJT_UZylbTQ0/" target="_blank" rel="noreferrer" aria-hidden="true">
+                            <img src="./PRAVIN A - Portfolio_files/eSim.jpeg" alt="">
+                            <span>FOSSEE Internship</span>
+                        </a>
+                        <a class="highlight-card" href="https://www.linkedin.com/posts/pravin0451p_vlsi-semiconductor-chipdesign-activity-7415679575529160704-nbeq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFPxxOQBGjc6StbkZRP9z53mJT_UZylbTQ0" target="_blank" rel="noreferrer" aria-hidden="true">
+                            <img src="./PRAVIN A - Portfolio_files/1_tops.jpg" alt="">
+                            <span>1-TOPS Finalist</span>
+                        </a>
+                        <a class="highlight-card" href="https://www.linkedin.com/posts/activity-7268647584850665472-v8uP?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFPxxOQBGjc6StbkZRP9z53mJT_UZylbTQ0" target="_blank" rel="noreferrer" aria-hidden="true">
+                            <img src="./PRAVIN A - Portfolio_files/selfe_hack.jpg" alt="">
+                            <span>SelfE Hackathon</span>
+                            
+                        </a>
+                        <a class="highlight-card" href="https://www.linkedin.com/posts/pravin0451p_nptel-vlsi-cmos-share-7456400049351053312-y8Zk?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFPxxOQBGjc6StbkZRP9z53mJT_UZylbTQ0" target="_blank" rel="noreferrer">
+                            <img src="./PRAVIN A - Portfolio_files/cmos_nptel.jpg" alt="NPTEL certification highlight">
+                            <span>NPTEL Top 1%</span>
+                        </a>
+                        <a class="highlight-card" href="https://www.linkedin.com/posts/activity-7326238438423224325-GkO8?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFPxxOQBGjc6StbkZRP9z53mJT_UZylbTQ0" target="_blank" rel="noreferrer" aria-hidden="true">
+                            <img src="./PRAVIN A - Portfolio_files/skillrack.jpg" alt="">
+                            <span>Skillrack Performer</span>
+                        </a>
+                        <a class="highlight-card" href="https://www.linkedin.com/posts/pravin0451p_nptel-elitesilver-top2percent-activity-7396510093942632448-yv64?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFPxxOQBGjc6StbkZRP9z53mJT_UZylbTQ0" target="_blank" rel="noreferrer" aria-hidden="true">
+                            <img src="./PRAVIN A - Portfolio_files/nptel.jpg" alt="">
+                            <span>NPTEL Top 2%</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resume summary section. The full PDF opens from the sidebar Show Resume button. -->
+            <section class="panel" id="resume">
+                <div class="panel-heading">
+                    <p class="eyebrow">Experience</p>
+                    <h2>Experience, education, and technical skills.</h2>
+                </div>
+
+                <div class="resume-layout">
+                    <div>
+                        <h3 class="section-title">Experience</h3>
+                        <div class="timeline">
+                            <article class="timeline-item">
+                                <span class="timeline-date">Oct 2025 - Jan 2026</span>
+                                <h4>Circuit Designer</h4>
+                                <p class="company">FOSSEE, IIT Bombay | Remote</p>
+                                <p>Digital designs, SPICE implementation, circuit simulation, subcircuit usage, and optimization.</p>
+                            </article>
+                            <article class="timeline-item">
+                                <span class="timeline-date">Sep 2025 - Oct 2025</span>
+                                <h4>Research Migration Contributor</h4>
+                                <p class="company">FOSSEE, IIT Bombay | Remote</p>
+                                <p>Analog circuit migration projects with CMOS charge pump simulation using KiCad and Ngspice.</p>
+                            </article>
+                            <article class="timeline-item">
+                                <span class="timeline-date">Nov 2025 - Dec 2025</span>
+                                <h4>Digital System Prototyping Using FPGA</h4>
+                                <p class="company">NIELIT Calicut | On-site</p>
+                                <p>FPGA prototyping, Xilinx Vivado basics, digital system design, and verification practice.</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="section-title">Education</h3>
+                        <div class="timeline">
+                            <article class="timeline-item">
+                                <span class="timeline-date">Aug 2024 - Present</span>
+                                <h4>B.E. Electronics and Communication Engineering</h4>
+                                <p class="company">Sri Eshwar College of Engineering</p>
+                            </article>
+                            <article class="timeline-item">
+                                <span class="timeline-date">2022 - 2024</span>
+                                <h4>Higher Secondary</h4>
+                                <p class="company">Holy Angel's Matric Higher Secondary School</p>
+                                <p>Mathematics and Computer Science | 95%</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="section-title">My Skills</h3>
+                <div class="skill-board">
+                    <div class="skill-row">
+                        <span>VLSI Design</span>
+                        <div class="skill-bar"><i style="width: 86%"></i></div>
+                        <b>80%</b>
+                    </div>
+                    <div class="skill-row">
+                        <span>Verilog HDL</span>
+                        <div class="skill-bar"><i style="width: 82%"></i></div>
+                        <b>90%</b>
+                    </div>
+                    <div class="skill-row">
+                        <span>FPGA Prototyping</span>
+                        <div class="skill-bar"><i style="width: 78%"></i></div>
+                        <b>70%</b>
+                    </div>
+                    <div class="skill-row">
+                        <span>EDA Tools</span>
+                        <div class="skill-bar"><i style="width: 74%"></i></div>
+                        <b>70%</b>
+                    </div>
+                    <div class="skill-row">
+                        <span>Python Language</span>
+                        <div class="skill-bar"><i style="width: 72%"></i></div>
+                        <b>40%</b>
+                    </div>
+                    <div class="skill-row">
+                        <span>C Language</span>
+                        <div class="skill-bar"><i style="width: 76%"></i></div>
+                        <b>80%</b>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects section: cards are rendered from portfolioData.projects in script.js. -->
+            <section class="panel" id="projects">
+                <div class="panel-heading">
+                    <p class="eyebrow">Portfolio</p>
+                    <h2>Selected engineering and web projects.</h2>
+                </div>
+
+                <div class="filter-bar" aria-label="Project filters">
+                    <button class="filter-btn active" type="button" data-filter="all">All</button>
+                    <button class="filter-btn" type="button" data-filter="rtl">RTL</button>
+                    <button class="filter-btn" type="button" data-filter="fpga">FPGA</button>
+                    <button class="filter-btn" type="button" data-filter="web">Web</button>
+                </div>
+
+                <div class="project-grid" id="projectGrid"></div>
+            </section>
+
+            <!-- Achievements section: cards are rendered from portfolioData.achievements in script.js. -->
+            <section class="panel" id="achievements">
+                <div class="panel-heading">
+                    <p class="eyebrow">Achievements</p>
+                    <h2>Achievements</h2>
+                </div>
+
+                <div class="achievement-grid" id="achievementGrid"></div>
+            </section>
+
+            <!-- Certifications section: list items are rendered from portfolioData.certifications in script.js. -->
+            <section class="panel" id="certifications">
+                <div class="panel-heading">
+                    <p class="eyebrow">Certifications</p>
+                    <h2>Licenses & Certifications</h2>
+                </div>
+
+                <div class="certification-list" id="certificationList"></div>
+            </section>
+
+            <!-- Contact section: mailto opens the visitor's configured email app. -->
+            <section class="panel" id="contact">
+                <div class="panel-heading">
+                    <p class="eyebrow">Contact</p>
+                    <h2>Let us build something practical and silicon-minded.</h2>
+                </div>
+
+                <div class="contact-layout">
+                    <form class="contact-form" id="contactForm" action="mailto:pravin.a2024ece@sece.ac.in" method="POST" data-recipient="pravin.a2024ece@sece.ac.in">
+                        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                        <label>
+                            Full Name
+                            <input type="text" name="name" placeholder="Your name" required>
+                        </label>
+                        <label>
+                            Email Address
+                            <input type="email" name="email" placeholder="you@example.com" required>
+                        </label>
+                        <label>
+                            Subject
+                            <input type="text" name="subject" placeholder="Project, internship, collaboration..." required>
+                        </label>
+                        <label>
+                            Message
+                            <textarea name="message" rows="6" placeholder="Write your message" required></textarea>
+                        </label>
+                        <button type="submit">Send Message</button>
+                        <p class="form-status" id="formStatus" role="status"></p>
+                    </form>
+
+                    <div class="contact-panel">
+                        <article>
+                            <span>Email</span>
+                            <a href="mailto:pravin.a2024ece@sece.ac.in">pravin.a2024ece@sece.ac.in</a>
+                        </article>
+                        <article>
+                            <span>Phone</span>
+                            <a href="tel:+919345802099">+91 93458 02099</a>
+                        </article>
+                        <article>
+                            <span>Location</span>
+                            <p>Namakkal, Tamil Nadu, India</p>
+                        </article>
+                        <article>
+                            <span>Profiles</span>
+                            <div class="inline-links">
+                                <a href="https://www.linkedin.com/in/pravin0451p" target="_blank" rel="noreferrer">LinkedIn</a>
+                                <a href="https://github.com/pravin2007-ctrl" target="_blank" rel="noreferrer">GitHub</a>
+                                <a href="https://www.instagram.com/pravin0451p/" target="_blank" rel="noreferrer">Instagram</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>Copyright 2026 PRAVIN A. All rights reserved.</p>
+    </footer>
+
+    <script src="./PRAVIN A - Portfolio_files/script.js"></script>
+</body>
+</html>
